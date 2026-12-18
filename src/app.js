@@ -3,6 +3,7 @@ import { addEmployee, getAllEmployees, getEmployeeById, updateEmployee, deleteEm
 import readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
 //employee management system - version 1//
+// Version 2 - Git diff practice
 
 const rl = readline.createInterface({
    input : process.stdin,
