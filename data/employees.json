@@ -1,0 +1,14 @@
+[
+  {
+    "id": 101,
+    "name": "sri",
+    "email": "@gmail.com",
+    "phoneNumber": "8964556787",
+    "role": "IT support",
+    "salary": 25000,
+    "department": "IT",
+    "address": "Banglore",
+    "dateOfJoining": "2026-12-13",
+    "dateOfBirth": "2001-07-04"
+  }
+]

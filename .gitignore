@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep example environment configuration if needed
+!.env.example
+
+# Logs
+*.log
+
+# Generated output
+output.txt
+sample.txt
