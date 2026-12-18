@@ -2,6 +2,7 @@ import Employee from './Employee.js';
 import { addEmployee, getAllEmployees, getEmployeeById, updateEmployee, deleteEmployee } from './EmployeeService.js';
 import readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
+//employee management system - version 1//
 
 const rl = readline.createInterface({
    input : process.stdin,
