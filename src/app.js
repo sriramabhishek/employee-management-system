@@ -1,6 +1,16 @@
 import Employee from './Employee.js';
 import { addEmployee, getAllEmployees, getEmployeeById, updateEmployee, deleteEmployee } from './EmployeeService.js';
 import readline from "node:readline/promises";
+import {
+    validateName,
+    validateSalary,
+    validateEmail,
+    validatePhone,
+    validateId,
+    validateDate,
+    validateEmployeeDates
+} from "./EmployeeValidation.js";
+
 import { stdin as input, stdout as output } from "node:process";
 //employee management system - version 1//
 // Version 2 - Git diff practice
@@ -43,6 +53,19 @@ async function startApp(){
         const address = await rl.question("Enter Address: ");
         const dateOfJoining = await rl.question("Enter Date of Joining (YYYY-MM-DD): ");
         const dateOfBirth = await rl.question("Enter Date of Birth (YYYY-MM-DD): ");
+
+        validateId(id);
+        validateName(name);
+        validateEmail(email);
+        validatePhone(phoneNumber);
+        validateSalary(salary);
+        validateName(role);
+        validateName(department);
+        validateName(address);
+        validateDate(dateOfJoining);
+        validateDate(dateOfBirth);
+         // Validate DOB and joining date together
+        validateEmployeeDates(dateOfBirth, dateOfJoining);
 
             const employee = new Employee(
                 id,
@@ -95,6 +118,7 @@ async function startApp(){
                 console.log("\n--- Search Employee By ID ---");
 
                     const id = Number(await rl.question("Enter Employee ID: "));
+                    validateId(id);
 
                     const employee = await getEmployeeById(id);
 
@@ -118,11 +142,11 @@ async function startApp(){
                     break;
                 }
 
-      case "4": {
+        case "4": {
                     console.log("\n--- Update Employee ---");
 
                     const id = Number(await rl.question("Enter Employee ID: "));
-
+                    validateId(id);
                     const employee = await getEmployeeById(id);
 
                     if (!employee) {
@@ -135,19 +159,36 @@ async function startApp(){
                     console.log(`Role: ${employee.role}`);
                     console.log(`Salary: ${employee.salary}`);
                     console.log(`Department: ${employee.department}`);
+                    console.log(`email: ${employee.email}`);
+                    console.log(`phoneNumber: ${employee.phoneNumber}`)
 
                     console.log("\nEnter new details (press Enter to keep existing value)");
 
                     const role = await rl.question("Enter New Role: ");
                     const salaryInput = await rl.question("Enter New Salary: ");
                     const department = await rl.question("Enter New Department: ");
+                    const email = await rl.question("Enter New email: ")
+                    const phone = await rl.question("Enter New phone number: ")
+                    if (email.trim() !== "") {
+                   validateEmail(email);
+                    }
+
+                    if(phone.trim() !==""){
+                        validatePhone(phone);
+                    }
+
+                    if (salaryInput.trim() !== "") {
+                    validateSalary(Number(salaryInput));
+                    }
 
                     const updatedDetails = {
                         role: role.trim() || employee.role,
                         salary: salaryInput.trim()
                             ? Number(salaryInput)
                             : employee.salary,
-                        department: department.trim() || employee.department
+                        department: department.trim() || employee.department,
+                        email: email.trim() || employee.email,
+                        phone: phone.trim() || employee.phoneNumber
                     };
 
                     const updatedEmployee = await updateEmployee(id, updatedDetails);
@@ -162,7 +203,7 @@ async function startApp(){
                         console.log("\n--- Delete Employee ---");
 
                         const id = Number(await rl.question("Enter Employee ID: "));
-
+                        validateId(id);
                         const employee = await getEmployeeById(id);
 
                         if (!employee) {

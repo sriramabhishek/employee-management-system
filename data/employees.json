@@ -1,14 +1,62 @@
 [
   {
-    "id": 101,
-    "name": "sri",
+    "id": 102,
+    "name": "Ravi",
+    "email": "ravi@email.com",
+    "phoneNumber": "7207345069",
+    "role": "Web Development",
+    "salary": 40000,
+    "department": "IT",
+    "address": "hyderabad",
+    "dateOfJoining": "2026-04-03",
+    "dateOfBirth": "2001-05-06"
+  },
+  {
+    "id": 103,
+    "name": "abhishek",
     "email": "@gmail.com",
-    "phoneNumber": "8964556787",
-    "role": "IT support",
+    "phoneNumber": "998967345678",
+    "role": "intern",
+    "salary": 15000,
+    "department": "IT",
+    "address": "Bnaglore",
+    "dateOfJoining": "2026-04-05",
+    "dateOfBirth": "2001-04-05"
+  },
+  {
+    "id": 104,
+    "name": "Sriram Abhishek",
+    "email": "sriramabhishek@gmail.com",
+    "phoneNumber": "9967234567",
+    "role": "Backend Intern",
+    "salary": 15000,
+    "department": "IT",
+    "address": "Vijayawada",
+    "dateOfJoining": "2026-12-14",
+    "dateOfBirth": "2000-11-13"
+  },
+  {
+    "id": 105,
+    "name": "Abhishek",
+    "email": "sri@gmail.com",
+    "phoneNumber": "9764522345",
+    "role": "Backend intern",
+    "salary": 20000,
+    "department": "Backend Department",
+    "address": "Banglore",
+    "dateOfJoining": "2026-11-03",
+    "dateOfBirth": "2002-12-05"
+  },
+  {
+    "id": 107,
+    "name": "Ravi",
+    "email": "ravi117@gmail.com",
+    "phoneNumber": "7203767890",
+    "role": "Backend Intern",
     "salary": 25000,
     "department": "IT",
     "address": "Banglore",
-    "dateOfJoining": "2026-12-13",
-    "dateOfBirth": "2001-07-04"
+    "dateOfJoining": "2026-12-07",
+    "dateOfBirth": "2001-12-08"
   }
 ]
