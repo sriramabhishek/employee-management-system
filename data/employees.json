@@ -58,5 +58,17 @@
     "address": "Banglore",
     "dateOfJoining": "2026-12-07",
     "dateOfBirth": "2001-12-08"
+  },
+  {
+    "id": 108,
+    "name": "Venkat",
+    "email": "Venkat@gmail.com",
+    "phoneNumber": "7203767890",
+    "role": "Testing",
+    "salary": 30000,
+    "department": "IT",
+    "address": "Vijayawada",
+    "dateOfJoining": "2026-12-06",
+    "dateOfBirth": "2001-10-13"
   }
 ]

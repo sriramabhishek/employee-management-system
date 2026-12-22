@@ -63,6 +63,15 @@ async function loadEmployee() {
         if (existingEmail) {
             throw new Error("Email address already registered");
         }
+    
+        // Check duplicate phone number
+    const existingPhone = employees.find(
+        emp => emp.phoneNumber.trim() === employee.phoneNumber.trim()
+    );
+
+    if (existingPhone) {
+        throw new Error("Phone number already registered");
+    }
 
     employees.push(employee);
    
